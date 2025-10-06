@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electricity Bill Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Electricity Bill Calculator</h2>
+  <form id="billForm">
+    <label for="name">Customer Name:</label>
+    <input type="text" id="name" required>
+
+    <label for="id">Customer ID:</label>
+    <input type="text" id="id" required>
+
+    <label for="type">Type of Connection:</label>
+    <select id="type" required>
+      <option value="house">House</option>
+      <option value="commercial">Commercial</option>
+    </select>
+
+    <label for="units">No. of Units Consumed:</label>
+    <input type="number" id="units" required min="0">
+
+    <label for="payment">Payment Mode:</label>
+    <select id="payment" required>
+      <option value="netbanking">Net Banking (2% Tax)</option>
+      <option value="credit">Credit Card (3.5% Charges)</option>
+    </select>
+
+    <!-- Change button to call addCustomer() -->
+    <button type="button" onclick="addCustomer()">Add</button>
+  </form>
+
+  <div id="result" class="result" style="display:none;"></div>
+  <!-- Add this div to show all customers -->
+  <div id="allResults"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
